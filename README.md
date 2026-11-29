@@ -4,6 +4,7 @@ A configurable, business-led framework for adopting AI safely and at pace. It co
 
 > **Positioning:** This community starter is informed by the NIST AI Risk Management Framework (AI RMF 1.0) and its Playbook. It is not a NIST publication, certification, legal opinion, or substitute for applicable laws and standards. Crosswalks are practical references, not official NIST mappings. Validate current requirements with legal, privacy, security, compliance, and domain experts.
 
+![Project Screenshot] (Images/Executive AI Governance Framework.png)
 ## Framework at a glance
 
 1. **Business direction:** Start with a measurable business objective and an accountable business owner.
