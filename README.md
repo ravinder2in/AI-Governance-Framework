@@ -15,7 +15,7 @@ A configurable, business-led framework for adopting AI safely and at pace. It co
 4. **Assurance:** Gather evidence, test controls, monitor outcomes, respond to incidents, and improve.
 5. **Enablement:** Offer reusable patterns, approved services, training, and fast review paths so teams can move safely without unnecessary friction.
 
-The NIST AI RMF functions—**Govern, Map, Measure, Manage**—are continuous and mutually reinforcing. This framework places them across the lifecycle rather than treating them as a one-time approval gate.
+The NIST AI RMF functions: **Govern, Map, Measure, Manage** are continuous and mutually reinforcing. This framework places them across the lifecycle rather than treating them as a one-time approval gate.
 
 ## Repository map
 
@@ -40,10 +40,6 @@ The NIST AI RMF functions—**Govern, Map, Measure, Manage**—are continuous an
 ## How to apply
 
 Tailor controls based on impact, data sensitivity, autonomy, scale, affected people, reversibility, and applicable obligations. Use the least burdensome controls that credibly address the risk. Reuse existing security, privacy, procurement, model risk, and product governance where they already work. See [Adoption model](framework/adoption-model.md) for different estate conditions.
-
-## Contributing
-
-Community contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [GOVERNANCE.md](GOVERNANCE.md). Open an issue for a proposed change and include its rationale, audience, sources, and potential impact.
 
 ## References
 
