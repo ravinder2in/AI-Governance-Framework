@@ -39,7 +39,7 @@ For small organizations, individuals may hold multiple roles, conflicts and deci
 
 ## Risk-tiered decision path
 
-Use impact and context—not the novelty of the model—to determine review depth. Consider: people affected, consequence and reversibility, autonomy and external actions, data sensitivity, scale, exposure, reliance on outputs, third-party dependencies, and legal/sector obligations. Define locally named tiers (for example, low, moderate, high, prohibited) and objective entry criteria. A high-impact or legally restricted use receives specialist and executive review. No numerical score should override a clear red flag.
+Use impact and context not the novelty of the model to determine review depth. Consider: people affected, consequence and reversibility, autonomy and external actions, data sensitivity, scale, exposure, reliance on outputs, third-party dependencies, and legal/sector obligations. Define locally named tiers (for example, low, moderate, high, prohibited) and objective entry criteria. A high-impact or legally restricted use receives specialist and executive review. No numerical score should override a clear red flag.
 
 ### Fast paths
 
