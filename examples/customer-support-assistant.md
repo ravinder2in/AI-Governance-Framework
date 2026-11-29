@@ -21,4 +21,4 @@ The assistant retrieves from approved support documentation and drafts responses
 
 ## Example measures
 
-Track handling time and quality together; unsupported answer rate; agent edits/overrides; escalation rate; privacy/security events; usage; user feedback; and whether service outcomes improve without harming customer experience. Set thresholds locally and define who acts when crossed.
+Track handling time and quality together, unsupported answer rate, agent edits/overrides, escalation rate, privacy/security events, usage, user feedback, and whether service outcomes improve without harming customer experience. Set thresholds locally and define who acts when crossed.
