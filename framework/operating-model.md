@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Enable AI use that advances approved business goals while making accountability, compliance, and risk visible and manageable. Governance should create clear paths to responsible use—not become a universal pre-approval bottleneck.
+Enable AI use that advances approved business goals while making accountability, compliance, and risk visible and manageable. Governance should create clear paths to responsible use, not become a universal pre-approval bottleneck.
 
 ## Executive mandate
 
