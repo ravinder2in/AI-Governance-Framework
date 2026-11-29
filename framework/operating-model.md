@@ -35,17 +35,17 @@ A standing, cross-functional body typically includes business/product, technolog
 | Independent risk/assurance | Challenge and evidence-based review | Testing, control assessment, independent findings |
 | Governance lead/secretariat | Intake, triage, decisions, reporting, framework upkeep | Risk register, decision log, metrics, actions |
 
-For small organizations, individuals may hold multiple roles; conflicts and decision authority should still be explicit. Reviewers advise or approve within delegated authority. Business owners remain accountable for purpose and outcome; technical owners remain accountable for operation.
+For small organizations, individuals may hold multiple roles, conflicts and decision authority should still be explicit. Reviewers advise or approve within delegated authority. Business owners remain accountable for purpose and outcome, technical owners remain accountable for operation.
 
 ## Risk-tiered decision path
 
-Use impact and context—not the novelty of the model—to determine review depth. Consider: people affected; consequence and reversibility; autonomy and external actions; data sensitivity; scale; exposure; reliance on outputs; third-party dependencies; and legal/sector obligations. Define locally named tiers (for example, low, moderate, high, prohibited) and objective entry criteria. A high-impact or legally restricted use receives specialist and executive review. No numerical score should override a clear red flag.
+Use impact and context—not the novelty of the model—to determine review depth. Consider: people affected, consequence and reversibility, autonomy and external actions, data sensitivity, scale, exposure, reliance on outputs, third-party dependencies, and legal/sector obligations. Define locally named tiers (for example, low, moderate, high, prohibited) and objective entry criteria. A high-impact or legally restricted use receives specialist and executive review. No numerical score should override a clear red flag.
 
 ### Fast paths
 
-- **Pre-approved pattern:** Use an approved model, data class, architecture, and bounded task; record owner and purpose; inherit tested controls.
-- **Standard review:** New integration or moderate impact; parallel reviews and reusable evidence.
-- **Enhanced review:** High-impact, sensitive, autonomous, externally exposed, or legally complex; deeper assessment and explicit residual-risk decision.
+- **Pre-approved pattern:** Use an approved model, data class, architecture, and bounded task, record owner and purpose, inherit tested controls.
+- **Standard review:** New integration or moderate impact, parallel reviews and reusable evidence.
+- **Enhanced review:** High-impact, sensitive, autonomous, externally exposed, or legally complex, deeper assessment and explicit residual-risk decision.
 - **Stop/escalate:** Unlawful purpose, prohibited data use, uncontrolled consequential action, or no accountable owner.
 
 ## Governance cadence
