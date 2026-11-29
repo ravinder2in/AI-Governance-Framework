@@ -4,10 +4,10 @@ This is a practical alignment aid, not an official NIST mapping, certification, 
 
 | NIST function | Framework implementation | Example work products |
 |---|---|---|
-| **GOVERN** (cross-cutting) | Operating model, executive mandate, policy, roles, risk appetite, workforce training, third-party accountability, decision logs, incident learning | Charter; policy; RACI; risk tiers; exception log; training plan; portfolio dashboard |
-| **MAP** | Business context, intended use, affected stakeholders, system boundaries, data and dependencies, impacts, assumptions, misuse and limitations | Intake; inventory; architecture/data flow; impact assessment; threat model; use limits |
-| **MEASURE** | Context-specific evaluation of validity, reliability, safety, security, privacy, fairness, explainability, and other relevant characteristics | Test plan/results; metrics; independent review; monitoring thresholds; limitations statement |
-| **MANAGE** | Prioritize, respond to, and monitor risks; select controls; document residual risk; handle incidents; reassess and retire | Risk treatment plan; readiness decision; monitoring; incident record; corrective action; retirement record |
+| **GOVERN** (cross-cutting) | Operating model, executive mandate, policy, roles, risk appetite, workforce training, third-party accountability, decision logs, incident learning | Charter, policy, RACI, risk tiers, exception log, training plan, portfolio dashboard |
+| **MAP** | Business context, intended use, affected stakeholders, system boundaries, data and dependencies, impacts, assumptions, misuse and limitations | Intake, inventory, architecture/data flow, impact assessment, threat model, use limits |
+| **MEASURE** | Context-specific evaluation of validity, reliability, safety, security, privacy, fairness, explainability, and other relevant characteristics | Test plan/results, metrics, independent review, monitoring thresholds, limitations statement |
+| **MANAGE** | Prioritize, respond to, and monitor risks, select controls, document residual risk, handle incidents, reassess and retire | Risk treatment plan, readiness decision, monitoring, incident record, corrective action, retirement record |
 
 ## Mapping across the lifecycle
 
