@@ -1,6 +1,6 @@
 # Adoption model for different environments
 
-Greenfield, Brownfield, Bluefield, and Greyfield describe implementation conditions—not risk ratings. Apply the same business-led intake and impact-based risk tiering in each, then adapt the rollout method.
+Greenfield, Brownfield, Bluefield, and Greyfield describe implementation conditions,not risk ratings. Apply the same business-led intake and impact-based risk tiering in each, then adapt the rollout method.
 
 | Environment | Typical condition | Governance approach | Low-friction first moves |
 |---|---|---|---|
