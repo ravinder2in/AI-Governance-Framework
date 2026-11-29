@@ -1,15 +1,15 @@
 # Repository governance
 
-This repository is a community-maintained practical framework. It is not an official NIST artifact.
+This repository is not an official NIST artifact.
 
 ## Decision principles
 
 - Keep business outcomes, affected stakeholders, and accountable owners explicit.
-- Scale requirements to risk and context; avoid blanket approval queues.
+- Scale requirements to risk and context, avoid blanket approval queues.
 - Prefer measurable control objectives and reusable evidence over tool-specific mandates.
 - Treat human oversight as meaningful authority, not a ceremonial review.
 - Publish rationale for material framework changes and acknowledge uncertainty.
-- Preserve traceability to authoritative sources; distinguish normative requirements from recommendations.
+- Preserve traceability to authoritative sources, distinguish normative requirements from recommendations.
 
 ## Change process
 
